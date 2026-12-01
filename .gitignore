@@ -246,3 +246,4 @@ build_output.txt
 # SonarQube
 .sonarlint
 .sonarqube
+mod.vdf
