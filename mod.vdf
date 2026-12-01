@@ -15,10 +15,28 @@ It is a fork of original mod [url=https://steamcommunity.com/sharedfiles/filedet
 [*]It spawns content of all active mods one by one(except DLC)
 [/list]
 
-Settings file is located in the mod config-folder and compatible with original mod, filename ends with '3668363654_Autotester.xml'.
-Here described how to find config: [url=https://ludeon.com/forums/index.php?topic=50995.0]https://ludeon.com/forums/index.php?topic=50995.0[/url]
+[h3]Content[/h3]
+[table]
+    [tr]
+		[th]Rimworld version[/th]
+        [th]Item[/th]
+        [th]Description[/th]
+    [/tr]
+	[tr]
+        [th]1.6[/th]
+        [th]Settings File[/th]
+        [th]Mod settings configured in file[/th]
+    [/tr]
+    [tr]
+        [th]1.7[/th]
+        [th]Settings[/th]
+        [th]Mod in-game settings, settings from file are discontinued[/th]
+    [/tr]
+[/table]
 
 [quote] [b]Warning:[/b] Because of the war in my country, electricity has become quite unpredictable. This means updates will come a bit slower than usual. Thank you for your support and for understanding my situation.[/quote]"
-	"changenote"		"version 1.0.0"
+	"changenote"		"
+	Added in-game settings
+	version 1.1.0"
 	"publishedfileid"		"3668363654"
 }
