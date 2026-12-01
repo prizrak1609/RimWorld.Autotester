@@ -18,7 +18,7 @@ public static class Log_Warning
 
         text = $"[WARNING]: {text}";
 
-        if (text.Contains("Translation data for language") && Settings.GenerateTranslationReport)
+        if (text.Contains("Translation data for language") && SettingsUI.Settings.GenerateTranslationReport)
         {
             var saveLocation = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
             if (text.NullOrEmpty())
@@ -35,7 +35,6 @@ public static class Log_Warning
 
     public static void Postfix(bool __state)
     {
-        Debug.LogWarning(StackTraceUtility.ExtractStackTrace());
         Debug.LogWarning("[[Autotest failed]]");
     }
 }

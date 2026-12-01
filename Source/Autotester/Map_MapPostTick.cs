@@ -77,7 +77,7 @@ public static class Map_MapPostTick
 
     private static void showOptions(ModContentPack modBeingTested)
 	{
-		if (Settings.OpenModOptions == false)
+		if (SettingsUI.Settings.OpenModOptions == false)
 		{
             Log.Message($"[Autotester]: {modBeingTested.Name} skipping opening options.");
             nextState(1);
@@ -126,7 +126,7 @@ public static class Map_MapPostTick
 
 	private static void spawnItems(ModContentPack modBeingTested)
 	{
-		if (Settings.SpawnModItems == false)
+		if (SettingsUI.Settings.SpawnModItems == false)
 		{
             Log.Message($"[Autotester]: {modBeingTested.Name} skipping spawning mod items.");
             nextState(1);
@@ -176,7 +176,7 @@ public static class Map_MapPostTick
 
 		if (allSpawnedThings.Count == currentThingIndexSelected)
 		{
-			if (Settings.GenerateTranslationTemplatePerMod == false)
+			if (SettingsUI.Settings.GenerateTranslationTemplatePerMod == false)
 			{
                 Log.Message($"[Autotester]: {modBeingTested.Name} skippinggenerating translation info.");
                 nextState(1);

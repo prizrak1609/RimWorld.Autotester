@@ -8,9 +8,6 @@ public static class Root_Play_SetupForQuickTestPlay
 {
     public static void Postfix()
     {
-        if (Settings.MapSize != 0)
-        {
-            Find.GameInitData.mapSize = Settings.MapSize;
-        }
+        Find.GameInitData.mapSize = SettingsUI.Settings.MapSize;
     }
 }

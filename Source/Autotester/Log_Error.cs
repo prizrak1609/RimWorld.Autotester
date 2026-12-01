@@ -18,7 +18,6 @@ public static class Log_Error
 
     public static void Postfix(bool __state)
     {
-        Debug.LogError(StackTraceUtility.ExtractStackTrace());
         Debug.LogError("[[Autotest failed]]");
     }
 }

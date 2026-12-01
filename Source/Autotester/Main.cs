@@ -11,11 +11,7 @@ public class Main : Mod
 {
     public Main(ModContentPack content) : base(content)
     {
-        Settings.instance.init(content);
-        Settings.instance.readSettings();
-
-        Log.Message($"[Autotester]: for RimWorld 1.7");
-        Log.Message($"[Autotester]: Loaded settings");
-        new Harmony("Mlie.Autotester").PatchAll(Assembly.GetExecutingAssembly());
+        Log.Message($"[Geel.Autotester.Forked]: for RimWorld 1.7");
+        new Harmony("Geel.Autotester.Forked").PatchAll(Assembly.GetExecutingAssembly());
     }
 }
